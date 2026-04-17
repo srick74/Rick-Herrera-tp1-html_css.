@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+
+.navbar {
+  background: #0a0a0a;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 25px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.menu {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+.nav-links a:hover {
+  color: #fff;
+}
+
+.nav-icons {
+  font-size: 14px;
+}
+
+
+.container {
+  padding: 40px;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+
+.card {
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.card-top {
+  padding: 35px 20px;
+}
+
+.card h2 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* INFO */
+.info {
+  background: #f0f0f0;
+  padding: 15px 20px;
+  font-size: 13px;
+  color: #0a0a0a;
+}
+
+.info p {
+  display: flex;
+  justify-content: space-between;
+  margin: 6px 0;
+}
+
+.info span {
+  color: #777;
+}
+
+.info b {
+  font-weight: 600;
+}
+
+
+.dark {
+  background: #1c1c1c;
+  color: #fff;
+}
+
+.green {
+  background: #2ea44f;
+}
+
+.green-dark {
+  background: #138a5c;
+}
+
+.light-blue {
+  background: #8fb7dc;
+}
+
+.yellow {
+  background: #f5c518;
+}
+
+.red {
+  background: #ea3e2c;
+}
+
+.wine {
+  background: #8c0c2b;
+  color: #fff;
+}
+
+.dark h2,
+.wine h2 {
+  color: #fff;
+}
+.bandera  {
+    height: 30px;
+    border-color: #f0f0f0;
+    border: 5px;
+}
+.logo {
+    height: 70px;
+}
